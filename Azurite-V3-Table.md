@@ -2,7 +2,9 @@ Welcome to the Azurite Azurite V3 Table project!
 
 ## Before you start
 
-### Basic concepts of Azurite V3 Table
+### Basic concepts of Azure Table
+
+
 
 ### Azurite V3 Table design
 
