@@ -2,7 +2,7 @@ Welcome to the Azurite Azurite V3 Table project!
 
 ## Pick up an TODO
 
-Open https://github.com/Azure/Azurite/projects/2 and find out a open item in TODO column. Assign the opened issue to yourself, or leave a message in the issue.
+Open https://github.com/Azure/Azurite/projects/2 and find out a open issue in TODO column. Assign the opened issue to yourself, or leave a message in the issue.
 
 ## Development
 
