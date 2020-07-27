@@ -28,7 +28,7 @@ For other features, you can also go to Azurite blob or queue implementation for 
 
 ## Debug
 
-Click F5 in Visual Studio Code to start Azurite project.
+Click F5 in Visual Studio Code to start Azurite project. `debug.log` will be in project root for reference.
 
 ## Testing
 
