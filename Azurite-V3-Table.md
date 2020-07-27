@@ -4,7 +4,7 @@ Welcome to the Azurite Azurite V3 Table project!
 
 Open https://github.com/Azure/Azurite/projects/2 and find out a open issue in TODO column. Assign the opened issue to yourself, or leave a message in the issue.
 
-Or use this query check all opening TODO items: 
+Or use following queries for all opening TODO items: 
 - [Phase 1 Preview Features, All](https://github.com/azure/azurite/issues?q=is%3Aissue+label%3Anewarch+label%3Atable-storage+label%3Afeatureparity+milestone%3A%22Preview+-+Azurite+V3+Table%22+is%3Aopen)
 - [Phase 1 Preview Features, Unassigned](https://github.com/azure/azurite/issues?q=is%3Aissue+label%3Anewarch+label%3Atable-storage+label%3Afeatureparity+milestone%3A%22Preview+-+Azurite+V3+Table%22+is%3Aopen+no%3Aassignee)
 - [Phase 1 Preview Testing, All](https://github.com/azure/azurite/issues?q=is%3Aissue+label%3Anewarch+label%3Atable-storage+label%3ATDD+milestone%3A%22Preview+-+Azurite+V3+Table%22+is%3Aopen+)
