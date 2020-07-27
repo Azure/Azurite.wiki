@@ -24,6 +24,8 @@ Take Create Table implementation as example for your contribution:
 - [LokiTableMetadataStore::createTable()](https://github.com/Azure/Azurite/blob/table/src/table/persistence/LokiTableMetadataStore.ts#L37)
 - [Create Table test cases](https://github.com/Azure/Azurite/blob/table/tests/table/apis/table.test.ts#L39)
 
+For most of RESTFul API implementation, there are 2 major parts to implement: Handler (TableHandler or ServiceHandler), and MetadataStore (LokiTableMetadataStore). LokiTableMetadataStore handles logic to persist metedata data and operate with LokiJS database. Methods provided in LokiTableMetadataStore should 1:1 mapping to Handler methods.
+
 For other features, you can also go to Azurite blob or queue implementation for reference.
 
 ## Debug
