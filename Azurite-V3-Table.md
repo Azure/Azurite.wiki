@@ -4,6 +4,8 @@ Welcome to the Azurite Azurite V3 Table project!
 
 Open https://github.com/Azure/Azurite/projects/2 and find out a open issue in TODO column. Assign the opened issue to yourself, or leave a message in the issue.
 
+Or use this query check all unsigned Opening TODO issues https://github.com/azure/azurite/issues?q=is%3Aissue+label%3Anewarch+label%3Atable-storage+label%3Afeatureparity+milestone%3A%22Preview+-+Azurite+V3+Table%22+is%3Aopen
+
 ## Development
 
 * Install git.
@@ -14,6 +16,15 @@ Open https://github.com/Azure/Azurite/projects/2 and find out a open issue in TO
 * Open Azurite folder with Visual Studio Code. `code .`
 * Install any recommended extensions recommended by Visual Studio Code.
 * Install Azurite dependencies. `npm install`.
+
+## Sample
+
+Take Create Table implementation as example for your contribution:
+- [TableHandler::create()](https://github.com/Azure/Azurite/blob/table/src/table/handlers/TableHandler.ts#L22)
+- [LokiTableMetadataStore::createTable()](https://github.com/Azure/Azurite/blob/table/src/table/persistence/LokiTableMetadataStore.ts#L37)
+- [Create Table test cases](https://github.com/Azure/Azurite/blob/table/tests/table/apis/table.test.ts#L39)
+
+For other features, you can also go to Azurite blob or queue implementation for reference.
 
 ## Debug
 
