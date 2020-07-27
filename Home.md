@@ -1,1 +1,1 @@
-Welcome to the Azurite wiki!
+[Azurite V3 Table Wiki](https://github.com/Azure/Azurite/wiki/Azurite-V3-Table)
