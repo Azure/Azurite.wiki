@@ -36,6 +36,8 @@ For other features, you can also go to Azurite blob or queue implementation for 
 
 Click F5 in Visual Studio Code to start Azurite project. `debug.log` will be in project root for reference.
 
+Refer to https://github.com/Azure/Azurite/wiki/Postman-Table-API to quickly import Table APIs to debug in Postman.
+
 ## Testing
 
 Always add a test case for the implementation.
